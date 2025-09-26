@@ -1,0 +1,15 @@
+body{
+    background: black;
+    color: white;
+}
+
+header{
+font-size:50px;
+border-bottom: solid 4px red;
+text-align: center;
+background: rgb(241, 235, 235);
+color: red;
+}
+img {
+    height: 200px;
+}
